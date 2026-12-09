@@ -47,13 +47,6 @@ const wdallo = {
   <img src="https://skillicons.dev/icons?i=js,ts,php,react,nodejs,python,express,mongodb,postgresql,docker,git,github,vscode,figma,photoshop" />
 </p>
 
-
-
-### 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wdallo&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph" />
-
-
 <div align="center">
 
 ### 💭 Random Dev Quote
